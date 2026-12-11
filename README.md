@@ -2,6 +2,8 @@
 
 Projets d'apprentissage **HTML & CSS**, du tout premier fichier HTML jusqu'au site complet et responsive **Omnifood**.
 
+![Aperçu du site Omnifood](screenshots/omnifood.png)
+
 ## Structure du dépôt
 
 ```
