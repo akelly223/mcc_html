@@ -1,0 +1,300 @@
+/* rem et em NE dépendent PAS de la taille de police du html dans les media queries ! À la place, 1rem = 1em = 16px */
+
+/**************************/
+/* EN DESSOUS DE 1344px (Petits écrans d'ordinateur) */
+/**************************/
+
+@media (max-width: 84em) {
+  .hero {
+    max-width: 120rem;
+  }
+
+  .titre-principal {
+    font-size: 4.4rem;
+  }
+
+  .galerie {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/**************************/
+/* EN DESSOUS DE 1200px (Tablettes en paysage) */
+/**************************/
+
+@media (max-width: 75em) {
+  html {
+    /* 9px / 16px  */
+    font-size: 56.25%;
+  }
+
+  .grille {
+    column-gap: 4.8rem;
+    row-gap: 6.4rem;
+  }
+
+  .titre-secondaire {
+    font-size: 3.6rem;
+  }
+
+  .titre-tertiaire {
+    font-size: 2.4rem;
+  }
+
+  .entete {
+    padding: 0 3.2rem;
+  }
+
+  .liste-nav-principale {
+    gap: 3.2rem;
+  }
+
+  .hero {
+    gap: 4.8rem;
+  }
+
+  .conteneur-temoignages {
+    padding: 9.6rem 3.2rem;
+  }
+}
+
+/**************************/
+/* EN DESSOUS DE 944px (Tablettes) */
+/**************************/
+
+@media (max-width: 59em) {
+  html {
+    /* 8px / 16px = 0.5 = 50% */
+    font-size: 50%;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 0 8rem;
+    gap: 6.4rem;
+  }
+
+  .boite-texte-hero,
+  .boite-img-hero {
+    text-align: center;
+  }
+
+  .img-hero {
+    width: 60%;
+  }
+
+  .repas-livres {
+    justify-content: center;
+    margin-top: 3.2rem;
+  }
+
+  .logos img {
+    height: 2.4rem;
+  }
+
+  .numero-etape {
+    font-size: 7.4rem;
+  }
+
+  .contenu-plat {
+    padding: 2.4rem 3.2rem 3.2rem 3.2rem;
+  }
+
+  .section-temoignages {
+    grid-template-columns: 1fr;
+  }
+
+  .galerie {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .action {
+    /* 3/5 = 60% + 2/5 = 40% */
+    grid-template-columns: 3fr 2fr;
+  }
+
+  .formulaire-action {
+    grid-template-columns: 1fr;
+  }
+
+  .bouton--formulaire {
+    margin-top: 1.2rem;
+  }
+
+  /* NAVIGATION MOBILE */
+  .bouton-nav-mobile {
+    display: block;
+  }
+
+  .nav-principale {
+    background-color: rgba(255, 255, 255, 0.97);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    transform: translateX(100%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease-in;
+
+    /* Cacher la navigation */
+    /* N'autorise AUCUNE transition */
+    /* display: none; */
+
+    /* 1) La cacher visuellement */
+    opacity: 0;
+
+    /* 2) La rendre inaccessible à la souris et au clavier */
+    pointer-events: none;
+
+    /* 3) La cacher aux lecteurs d'écran */
+    visibility: hidden;
+  }
+
+  .nav-ouverte .nav-principale {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  .nav-ouverte .icone-nav-mobile[name="close-outline"] {
+    display: block;
+  }
+
+  .nav-ouverte .icone-nav-mobile[name="menu-outline"] {
+    display: none;
+  }
+
+  .liste-nav-principale {
+    flex-direction: column;
+    gap: 4.8rem;
+  }
+
+  .lien-nav-principale:link,
+  .lien-nav-principale:visited {
+    font-size: 3rem;
+  }
+}
+
+/**************************/
+/* EN DESSOUS DE 704px (Petites tablettes) */
+/**************************/
+
+@media (max-width: 44em) {
+  .grille--3-col,
+  .grille--4-col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .regimes {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+
+  .titre-secondaire {
+    margin-bottom: 4.8rem;
+  }
+
+  .formule-tarif {
+    width: 100%;
+  }
+
+  .grille--pied {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .col-logo,
+  .col-adresse {
+    grid-column: span 3;
+  }
+
+  .col-nav {
+    grid-row: 1;
+    grid-column: span 2;
+    margin-bottom: 3.2rem;
+  }
+}
+
+/**************************/
+/* EN DESSOUS DE 544px (Téléphones) */
+/**************************/
+
+@media (max-width: 34em) {
+  .grille {
+    row-gap: 4.8rem;
+  }
+
+  .grille--2-col,
+  .grille--3-col,
+  .grille--4-col {
+    grid-template-columns: 1fr;
+  }
+
+  .bouton,
+  .bouton:link,
+  .bouton:visited {
+    padding: 2.4rem 1.6rem;
+  }
+
+  .section-hero {
+    padding: 2.4rem 0 6.4rem 0;
+  }
+
+  .hero {
+    padding: 0 3.2rem;
+  }
+
+  .img-hero {
+    width: 80%;
+  }
+
+  .logos img {
+    height: 1.2rem;
+  }
+
+  .boite-img-etape:nth-child(2) {
+    grid-row: 1;
+  }
+
+  .boite-img-etape:nth-child(6) {
+    grid-row: 5;
+  }
+
+  .boite-img-etape {
+    transform: translateY(2.4rem);
+  }
+
+  .temoignages {
+    grid-template-columns: 1fr;
+  }
+
+  .galerie {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem;
+  }
+
+  .action {
+    grid-template-columns: 1fr;
+  }
+
+  .boite-texte-action {
+    padding: 3.2rem;
+  }
+
+  .boite-img-action {
+    height: 32rem;
+    grid-row: 1;
+  }
+}
+
+/* 
+- Tailles de police (px)
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+
+- Système d'espacement (px)
+2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+*/

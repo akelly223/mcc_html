@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link href="style.css" rel="stylesheet" />
+
+    <title>Le langage de base du Web : HTML</title>
+  </head>
+
+  <body>
+    <!--
+    <h1>Le langage de base du Web : HTML</h1>
+    <h2>Le langage de base du Web : HTML</h2>
+    <h3>Le langage de base du Web : HTML</h3>
+    <h4>Le langage de base du Web : HTML</h4>
+    <h5>Le langage de base du Web : HTML</h5>
+    <h6>Le langage de base du Web : HTML</h6>
+    -->
+
+    <div class="conteneur">
+      <header class="entete-principal clearfix">
+        <h1>📘 Le Magazine du Code</h1>
+
+        <nav>
+          <!-- <strong>Ceci est la navigation</strong> -->
+          <a href="blog.html">Blog</a>
+          <a href="#">Défis</a>
+          <a href="flexbox.html">Flexbox</a>
+          <a href="css-grid.html">CSS Grid</a>
+        </nav>
+
+        <!-- <div class="nettoyer"></div> -->
+      </header>
+
+      <!-- NÉCESSAIRE UNIQUEMENT POUR FLEXBOX -->
+      <!-- <div class="ligne"> -->
+      <article>
+        <header class="entete-article">
+          <h2>Le langage de base du Web : HTML</h2>
+
+          <div class="boite-auteur">
+            <img
+              src="img/laura-jones.jpg"
+              alt="Portrait de Laura Jones"
+              height="50"
+              width="50"
+              class="img-auteur"
+            />
+
+            <p id="auteur" class="auteur">
+              Publié par <strong>Laura Jones</strong> le lundi 21 juin 2027
+            </p>
+          </div>
+
+          <img
+            src="img/post-img.jpg"
+            alt="Code HTML sur un écran"
+            width="500"
+            height="200"
+            class="img-article"
+          />
+          <button>❤️ J'aime</button>
+        </header>
+
+        <p>
+          Tous les sites et applications web modernes sont construits avec trois
+          technologies
+          <em>fondamentales</em>
+          : HTML, CSS et JavaScript. Ce sont les langages du web.
+        </p>
+
+        <p>
+          Dans cet article, concentrons-nous sur le HTML. Nous allons découvrir
+          ce qu'est le HTML, et pourquoi vous devriez vous aussi l'apprendre.
+        </p>
+
+        <h3>Qu'est-ce que le HTML ?</h3>
+        <p>
+          HTML signifie <strong>H</strong>yper<strong>T</strong>ext
+          <strong>M</strong>arkup <strong>L</strong>anguage (langage de balisage
+          hypertexte). C'est un langage de balisage que les développeurs web
+          utilisent pour structurer et décrire le contenu d'une page web (ce
+          n'est pas un langage de programmation).
+        </p>
+        <p>
+          Le HTML est composé d'éléments qui décrivent différents types de
+          contenu : paragraphes, liens, titres, images, vidéos, etc. Les
+          navigateurs web comprennent le HTML et affichent le code HTML sous
+          forme de sites web.
+        </p>
+        <p>En HTML, chaque élément est composé de 3 parties :</p>
+
+        <ol>
+          <li class="premier-li">La balise ouvrante</li>
+          <li>La balise fermante</li>
+          <li>Le contenu de l'élément</li>
+        </ol>
+
+        <p>
+          Vous pouvez en apprendre davantage sur
+          <a
+            href="https://developer.mozilla.org/fr/docs/Web/HTML"
+            target="_blank"
+            >MDN Web Docs</a
+          >.
+        </p>
+
+        <h3>Pourquoi apprendre le HTML ?</h3>
+
+        <p>
+          Il existe d'innombrables raisons d'apprendre le langage fondamental du
+          web. En voici 5 :
+        </p>
+
+        <ul>
+          <li class="premier-li">
+            Pour savoir utiliser le langage fondamental du développement web
+          </li>
+          <li>
+            Pour créer à la main de magnifiques sites web au lieu de dépendre
+            d'outils comme WordPress ou Wix
+          </li>
+          <li>Pour créer des applications web</li>
+          <li>Pour impressionner ses amis</li>
+          <li>Pour s'amuser 😃</li>
+        </ul>
+
+        <p>J'espère que vous avez appris quelque chose de nouveau. À bientôt !</p>
+      </article>
+
+      <aside>
+        <h4>Articles similaires</h4>
+
+        <ul class="similaires">
+          <li class="article-similaire">
+            <img
+              src="img/related-1.jpg"
+              alt="Personne en train de programmer"
+              width="75"
+              height="75"
+            />
+            <div>
+              <a href="#" class="lien-similaire"
+                >Comment apprendre le développement web</a
+              >
+              <p class="auteur-similaire">Par Jonas Schmedtmann</p>
+            </div>
+          </li>
+          <li class="article-similaire">
+            <img
+              src="img/related-2.jpg"
+              alt="Éclair"
+              width="75"
+              height="75"
+            />
+            <div>
+              <a href="#" class="lien-similaire">Les pouvoirs méconnus du CSS</a>
+              <p class="auteur-similaire">Par Jim Dillon</p>
+            </div>
+          </li>
+          <li class="article-similaire">
+            <img
+              src="img/related-3.jpg"
+              alt="Code JavaScript sur un écran"
+              width="75"
+              height="75"
+            />
+            <div>
+              <a href="#" class="lien-similaire"
+                >Pourquoi JavaScript est génial</a
+              >
+              <p class="auteur-similaire">Par Matilda</p>
+            </div>
+          </li>
+        </ul>
+      </aside>
+      <!-- </div> -->
+
+      <footer>
+        <p id="droits-auteur" class="droits-auteur texte">
+          Copyright &copy; 2027 par Le Magazine du Code.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

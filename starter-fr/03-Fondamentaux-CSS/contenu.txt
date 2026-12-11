@@ -1,0 +1,34 @@
+📘 Le Magazine du Code
+
+Le langage de base du Web : HTML
+
+Publié par Laura Jones le lundi 21 juin 2027
+
+Tous les sites et applications web modernes sont construits avec trois technologies fondamentales : HTML, CSS et JavaScript. Ce sont les langages du web.
+
+Dans cet article, concentrons-nous sur le HTML. Nous allons découvrir ce qu'est le HTML, et pourquoi vous devriez vous aussi l'apprendre.
+
+Qu'est-ce que le HTML ?
+
+HTML signifie HyperText Markup Language (langage de balisage hypertexte). C'est un langage de balisage que les développeurs web utilisent pour structurer et décrire le contenu d'une page web (ce n'est pas un langage de programmation).
+
+Le HTML est composé d'éléments qui décrivent différents types de contenu : paragraphes, liens, titres, images, vidéos, etc. Les navigateurs web comprennent le HTML et affichent le code HTML sous forme de sites web.
+
+En HTML, chaque élément est composé de 3 parties :
+
+La balise ouvrante
+La balise fermante
+Le contenu de l'élément
+Vous pouvez en apprendre davantage sur MDN Web Docs.
+
+Pourquoi apprendre le HTML ?
+
+Il existe d'innombrables raisons d'apprendre le langage fondamental du web. En voici 5 :
+
+Pour savoir utiliser le langage fondamental du développement web
+Pour créer à la main de magnifiques sites web au lieu de dépendre d'outils comme WordPress ou Wix
+Pour créer des applications web
+Pour impressionner ses amis
+Pour s'amuser 😃
+
+J'espère que vous avez appris quelque chose de nouveau. À bientôt !

@@ -1,0 +1,289 @@
+/*
+--- 01 SYSTÈME TYPOGRAPHIQUE
+
+- Tailles de police (px)
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+
+- Graisses de police
+Par défaut : 400
+Moyen : 500
+Demi-gras : 600
+Gras : 700
+
+- Hauteurs de ligne
+Default: 1
+Petite : 1.05
+Moyenne : 1.2
+Paragraphe par défaut : 1.6
+Grande : 1.8
+
+- Espacement des lettres
+-0.5px
+0.75px
+
+--- 02 COULEURS
+
+- Principale : #e67e22
+- Teintes claires :
+#fdf2e9
+#fae5d3
+#eb984e
+
+- Teintes foncées : 
+#cf711f
+#45260a
+
+- Accents :
+- Gris
+
+#888
+#767676 (gris le plus clair autorisé sur #fff)
+#6f6f6f (gris le plus clair autorisé sur #fdf2e9)
+#555
+#333
+
+--- 05 OMBRES
+
+0 2.4rem 4.8rem rgba(0, 0, 0, 0.075);
+
+--- 06 ARRONDIS (BORDER-RADIUS)
+
+Par défaut : 9px
+Moyen : 11px
+
+--- 07 ESPACES
+
+- Système d'espacement (px)
+2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+*/
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* font-size: 10px; */
+
+  /* 10px / 16px = 0.625 = 62.5% */
+  /* Pourcentage de la taille de police définie dans le navigateur de l'utilisateur */
+  font-size: 62.5%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  line-height: 1;
+  font-weight: 400;
+  color: #555;
+
+  /* Ne fonctionne que s'il n'y a rien de positionné en absolu par rapport au body */
+  overflow-x: hidden;
+}
+
+/**************************/
+/* COMPOSANTS GÉNÉRAUX RÉUTILISABLES */
+/**************************/
+
+.conteneur {
+  /* 1140px */
+  max-width: 120rem;
+  padding: 0 3.2rem;
+  margin: 0 auto;
+}
+
+.grille {
+  display: grid;
+  column-gap: 6.4rem;
+  row-gap: 9.6rem;
+
+  /* margin-bottom: 9.6rem; */
+}
+
+/* .grille:last-child {
+  margin-bottom: 0;
+} */
+
+.grille:not(:last-child) {
+  margin-bottom: 9.6rem;
+}
+
+.grille--2-col {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grille--3-col {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grille--4-col {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* .grille--5-col {
+  grid-template-columns: repeat(5, 1fr);
+} */
+
+.grille--centre-v {
+  align-items: center;
+}
+
+.titre-principal,
+.titre-secondaire,
+.titre-tertiaire {
+  font-weight: 700;
+  color: #333;
+  /* color: #45260a; */
+  /* color: #343a40; */
+  letter-spacing: -0.5px;
+}
+
+.titre-principal {
+  font-size: 5.2rem;
+  line-height: 1.05;
+  margin-bottom: 3.2rem;
+}
+
+.titre-secondaire {
+  font-size: 4.4rem;
+  line-height: 1.2;
+  margin-bottom: 9.6rem;
+}
+
+.titre-tertiaire {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 3.2rem;
+}
+
+.sous-titre {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #cf711f;
+  text-transform: uppercase;
+  margin-bottom: 1.6rem;
+  letter-spacing: 0.75px;
+}
+
+.bouton,
+.bouton:link,
+.bouton:visited {
+  display: inline-block;
+
+  text-decoration: none;
+  font-size: 2rem;
+  font-weight: 600;
+  padding: 1.6rem 3.2rem;
+  border-radius: 9px;
+
+  /* Nécessaire uniquement pour .bouton */
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+
+  /* Mettre la transition sur l'« état » d'origine */
+  /* transition: background-color 0.3s; */
+  transition: all 0.3s;
+}
+
+.bouton--plein:link,
+.bouton--plein:visited {
+  background-color: #e67e22;
+  color: #fff;
+}
+
+.bouton--plein:hover,
+.bouton--plein:active {
+  background-color: #cf711f;
+}
+
+.bouton--contour:link,
+.bouton--contour:visited {
+  background-color: #fff;
+  color: #555;
+}
+
+.bouton--contour:hover,
+.bouton--contour:active {
+  background-color: #fdf2e9;
+
+  /* border: 3px solid #fff; */
+
+  /* Astuce pour ajouter une bordure à l'intérieur */
+  box-shadow: inset 0 0 0 3px #fff;
+}
+
+.bouton--formulaire {
+  background-color: #45260a;
+  color: #fdf2e9;
+  align-self: end;
+  padding: 1.2rem;
+}
+
+.bouton--formulaire:hover {
+  background-color: #fff;
+  color: #555;
+}
+
+.lien:link,
+.lien:visited {
+  display: inline-block;
+  color: #e67e22;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+  transition: all 0.3s;
+}
+
+.lien:hover,
+.lien:active {
+  color: #cf711f;
+  border-bottom: 1px solid transparent;
+}
+
+.liste {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.element-liste {
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  line-height: 1.2;
+}
+
+.icone-liste {
+  width: 3rem;
+  height: 3rem;
+  color: #e67e22;
+}
+
+*:focus {
+  outline: none;
+  /* outline: 4px dotted #e67e22; */
+  /* outline-offset: 8px; */
+  box-shadow: 0 0 0 0.8rem rgba(230, 125, 34, 0.5);
+}
+
+/* CLASSES UTILITAIRES / DE RÉGLAGE */
+.marge-droite-pt {
+  margin-right: 1.6rem !important;
+}
+
+.marge-bas-moy {
+  margin-bottom: 4.8rem !important;
+}
+
+.texte-centre {
+  text-align: center;
+}
+
+strong {
+  font-weight: 500;
+}

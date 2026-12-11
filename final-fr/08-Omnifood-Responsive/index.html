@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- Toujours inclure cette ligne de code !!! -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule=""
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <title>Omnifood</title>
+  </head>
+  <body>
+    <header class="entete">
+      <a href="#">
+        <img class="logo" alt="Logo Omnifood" src="img/omnifood-logo.png" />
+      </a>
+
+      <nav class="nav-principale">
+        <ul class="liste-nav-principale">
+          <li>
+            <a class="lien-nav-principale" href="#"
+              >Comment ça marche</a
+            >
+          </li>
+          <li><a class="lien-nav-principale" href="#">Repas</a></li>
+          <li>
+            <a class="lien-nav-principale" href="#">Témoignages</a>
+          </li>
+          <li><a class="lien-nav-principale" href="#">Tarifs</a></li>
+          <li>
+            <a class="lien-nav-principale nav-action" href="#"
+              >Essai gratuit</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <button class="bouton-nav-mobile">
+        <ion-icon class="icone-nav-mobile" name="menu-outline"></ion-icon>
+        <ion-icon class="icone-nav-mobile" name="close-outline"></ion-icon>
+      </button>
+    </header>
+
+    <main>
+      <section class="section-hero">
+        <div class="hero">
+          <div class="boite-texte-hero">
+            <h1 class="titre-principal">
+              Un repas sain livré à votre porte, chaque jour
+            </h1>
+            <p class="description-hero">
+              L'abonnement alimentaire intelligent, 365 jours par an, qui vous
+              fera manger sainement à nouveau. Adapté à vos goûts personnels et
+              à vos besoins nutritionnels.
+            </p>
+            <a href="#" class="bouton bouton--plein marge-droite-pt"
+              >Commencez à bien manger</a
+            >
+
+            <a href="#" class="bouton bouton--contour"
+              >En savoir plus &darr;</a
+            >
+            <div class="repas-livres">
+              <div class="imgs-livres">
+                <img src="img/customers/customer-1.jpg" alt="Photo de client" />
+                <img src="img/customers/customer-2.jpg" alt="Photo de client" />
+                <img src="img/customers/customer-3.jpg" alt="Photo de client" />
+                <img src="img/customers/customer-4.jpg" alt="Photo de client" />
+                <img src="img/customers/customer-5.jpg" alt="Photo de client" />
+                <img src="img/customers/customer-6.jpg" alt="Photo de client" />
+              </div>
+              <p class="texte-livres">
+                <span>250 000+</span> repas livrés l'année dernière !
+              </p>
+            </div>
+          </div>
+          <div class="boite-img-hero">
+            <img
+              src="img/hero.png"
+              class="img-hero"
+              alt="Femme savourant un repas, repas dans des boîtes de conservation et bols de nourriture sur une table"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section-presse">
+        <div class="conteneur">
+          <h2 class="titre-presse">Vu dans la presse</h2>
+          <div class="logos">
+            <img src="img/logos/techcrunch.png" alt="Logo de Techcrunch" />
+            <img
+              src="img/logos/business-insider.png"
+              alt="Logo de Business Insider"
+            />
+            <img
+              src="img/logos/the-new-york-times.png"
+              alt="Logo du New York Times"
+            />
+            <img src="img/logos/forbes.png" alt="Logo de Forbes" />
+            <img src="img/logos/usa-today.png" alt="Logo de USA Today" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section-fonctionnement">
+        <div class="conteneur">
+          <span class="sous-titre">Comment ça marche</span>
+          <h2 class="titre-secondaire">
+            Votre dose quotidienne de santé en 3 étapes simples
+          </h2>
+        </div>
+
+        <div class="conteneur grille grille--2-col grille--centre-v">
+          <!-- ÉTAPE 01 -->
+          <div class="boite-texte-etape">
+            <p class="numero-etape">01</p>
+            <h3 class="titre-tertiaire">
+              Dites-nous ce que vous aimez (et ce que vous n'aimez pas)
+            </h3>
+            <p class="description-etape">
+              Ne perdez plus jamais de temps à vous demander quoi manger !
+              L'IA d'Omnifood créera un programme de repas hebdomadaire 100 %
+              personnalisé, rien que pour vous. Elle s'assure que vous recevez
+              tous les nutriments et vitamines dont vous avez besoin, quel que
+              soit votre régime alimentaire !
+            </p>
+          </div>
+
+          <div class="boite-img-etape">
+            <img
+              src="img/app/app-screen-1.png"
+              class="img-etape"
+              alt="Écran de l'application iPhone
+            pour choisir ses préférences"
+            />
+          </div>
+
+          <!-- ÉTAPE 02 -->
+          <div class="boite-img-etape">
+            <img
+              src="img/app/app-screen-2.png"
+              class="img-etape"
+              alt="Écran de l'application iPhone
+            pour valider le programme de repas"
+            />
+          </div>
+          <div class="boite-texte-etape">
+            <p class="numero-etape">02</p>
+            <h3 class="titre-tertiaire">
+              Validez votre programme de repas hebdomadaire
+            </h3>
+            <p class="description-etape">
+              Une fois par semaine, validez le programme de repas généré pour
+              vous par l'IA d'Omnifood. Vous pouvez changer des ingrédients,
+              remplacer des repas entiers, ou même ajouter vos propres recettes.
+            </p>
+          </div>
+
+          <!-- ÉTAPE 03 -->
+          <div class="boite-texte-etape">
+            <p class="numero-etape">03</p>
+            <h3 class="titre-tertiaire">
+              Recevez vos repas au moment qui vous convient
+            </h3>
+            <p class="description-etape">
+              Les meilleurs chefs de la ville cuisineront le repas choisi chaque
+              jour, et nous vous le livrerons à votre porte au moment qui vous
+              arrange le mieux. Vous pouvez changer l'horaire et l'adresse de
+              livraison chaque jour !
+            </p>
+          </div>
+          <div class="boite-img-etape">
+            <img
+              src="img/app/app-screen-3.png"
+              class="img-etape"
+              alt="Écran de l'application iPhone
+            pour la livraison"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section-repas">
+        <div class="conteneur texte-centre">
+          <span class="sous-titre">Repas</span>
+          <h2 class="titre-secondaire">
+            L'IA d'Omnifood choisit parmi plus de 5 000 recettes
+          </h2>
+        </div>
+
+        <div class="conteneur grille grille--3-col marge-bas-moy">
+          <div class="plat">
+            <img
+              src="img/meals/meal-1.jpg"
+              class="img-plat"
+              alt="Gyozas japonais"
+            />
+            <div class="contenu-plat">
+              <div class="etiquettes-plat">
+                <span class="etiquette etiquette--vegetarien">Végétarien</span>
+              </div>
+              <p class="titre-plat">Gyozas japonais</p>
+              <ul class="attributs-plat">
+                <li class="attribut-plat">
+                  <ion-icon class="icone-plat" name="flame-outline"></ion-icon>
+                  <span><strong>650</strong> calories</span>
+                </li>
+                <li class="attribut-plat">
+                  <ion-icon
+                    class="icone-plat"
+                    name="restaurant-outline"
+                  ></ion-icon>
+                  <span>NutriScore &reg; <strong>74</strong></span>
+                </li>
+                <li class="attribut-plat">
+                  <ion-icon class="icone-plat" name="star-outline"></ion-icon>
+                  <span>Note de <strong>4,9</strong> (537)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="plat">
+            <img
+              src="img/meals/meal-2.jpg"
+              class="img-plat"
+              alt="Salade d'avocat"
+            />
+            <div class="contenu-plat">
+              <div class="etiquettes-plat">
+                <span class="etiquette etiquette--vegan">Vegan</span>
+                <span class="etiquette etiquette--paleo">Paléo</span>
+              </div>
+              <p class="titre-plat">Salade d'avocat</p>
+              <ul class="attributs-plat">
+                <li class="attribut-plat">
+                  <ion-icon class="icone-plat" name="flame-outline"></ion-icon>
+                  <span><strong>400</strong> calories</span>
+                </li>
+                <li class="attribut-plat">
+                  <ion-icon
+                    class="icone-plat"
+                    name="restaurant-outline"
+                  ></ion-icon>
+                  <span>NutriScore &reg; <strong>92</strong></span>
+                </li>
+                <li class="attribut-plat">
+                  <ion-icon class="icone-plat" name="star-outline"></ion-icon>
+                  <span>Note de <strong>4,8</strong> (441)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="regimes">
+            <h3 class="titre-tertiaire">Compatible avec tous les régimes :</h3>
+            <ul class="liste">
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Végétarien</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Vegan</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Pescétarien</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Sans gluten</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Sans lactose</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Céto</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Paléo</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Pauvre en FODMAP</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Adapté aux enfants</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="conteneur toutes-recettes">
+          <a href="#" class="lien">Voir toutes les recettes &rarr;</a>
+        </div>
+      </section>
+
+      <section class="section-temoignages">
+        <div class="conteneur-temoignages">
+          <span class="sous-titre">Témoignages</span>
+          <h2 class="titre-secondaire">
+            Une fois qu'on a essayé, impossible de revenir en arrière
+          </h2>
+
+          <div class="temoignages">
+            <figure class="temoignage">
+              <img
+                class="img-temoignage"
+                alt="Photo du client Dave Bryson"
+                src="img/customers/dave.jpg"
+              />
+              <blockquote class="texte-temoignage">
+                Des repas pas chers, sains et délicieux, sans même avoir à
+                commander manuellement ! C'est vraiment magique.
+              </blockquote>
+              <p class="nom-temoignage">&mdash; Dave Bryson</p>
+            </figure>
+
+            <figure class="temoignage">
+              <img
+                class="img-temoignage"
+                alt="Photo du client Ben Hadley"
+                src="img/customers/ben.jpg"
+              />
+              <blockquote class="texte-temoignage">
+                L'algorithme d'IA est incroyablement bon, il choisit les bons
+                repas pour moi à chaque fois. C'est génial de ne plus se soucier
+                de la nourriture !
+              </blockquote>
+              <p class="nom-temoignage">&mdash; Ben Hadley</p>
+            </figure>
+
+            <figure class="temoignage">
+              <img
+                class="img-temoignage"
+                alt="Photo du client Steve Miller"
+                src="img/customers/steve.jpg"
+              />
+              <blockquote class="texte-temoignage">
+                Omnifood me sauve la vie ! Je viens de créer une entreprise, donc
+                je n'ai pas le temps de cuisiner. Je ne pourrais plus vivre sans
+                mes repas quotidiens !
+              </blockquote>
+              <p class="nom-temoignage">&mdash; Steve Miller</p>
+            </figure>
+
+            <figure class="temoignage">
+              <img
+                class="img-temoignage"
+                alt="Photo de la cliente Hannah Smith"
+                src="img/customers/hannah.jpg"
+              />
+              <blockquote class="texte-temoignage">
+                J'ai pris Omnifood pour toute la famille, et ça libère tellement
+                de temps ! En plus, tout est bio, vegan et sans plastique.
+              </blockquote>
+              <p class="nom-temoignage">&mdash; Hannah Smith</p>
+            </figure>
+          </div>
+        </div>
+
+        <div class="galerie">
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-1.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+            <!-- <figcaption>Légende</figcaption> -->
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-2.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-3.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-4.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-5.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-6.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-7.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-8.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-9.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-10.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-11.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+          <figure class="element-galerie">
+            <img
+              src="img/gallery/gallery-12.jpg"
+              alt="Photo de plats joliment
+            présentés"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section-tarifs">
+        <div class="conteneur">
+          <span class="sous-titre">Tarifs</span>
+          <h2 class="titre-secondaire">
+            Bien manger sans se ruiner
+          </h2>
+        </div>
+
+        <div class="conteneur grille grille--2-col marge-bas-moy">
+          <div class="formule-tarif formule-tarif--debutant">
+            <header class="entete-formule">
+              <p class="nom-formule">Débutant</p>
+              <p class="prix-formule"><span>$</span>399</p>
+              <p class="texte-formule">par mois. Soit seulement 13 $ par repas !</p>
+            </header>
+            <ul class="liste">
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>1 repas par jour</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Commande de 11h à 21h</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Livraison gratuite</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="close-outline"></ion-icon>
+              </li>
+            </ul>
+            <div class="inscription-formule">
+              <a href="#" class="bouton bouton--plein">Commencez à bien manger</a>
+            </div>
+          </div>
+
+          <div class="formule-tarif formule-tarif--complete">
+            <header class="entete-formule">
+              <p class="nom-formule">Complète</p>
+              <p class="prix-formule"><span>$</span>649</p>
+              <p class="texte-formule">par mois. Soit seulement 11 $ par repas !</p>
+            </header>
+            <ul class="liste">
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span><strong>2 repas</strong> par jour</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Commande <strong>24h/24, 7j/7</strong></span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Livraison gratuite</span>
+              </li>
+              <li class="element-liste">
+                <ion-icon class="icone-liste" name="checkmark-outline"></ion-icon>
+                <span>Accès aux dernières recettes</span>
+              </li>
+            </ul>
+            <div class="inscription-formule">
+              <a href="#" class="bouton bouton--plein">Commencez à bien manger</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="conteneur grille">
+          <aside class="details-formule">
+            Les prix incluent toutes les taxes applicables. Vous pouvez annuler
+            à tout moment. Les deux formules comprennent :
+          </aside>
+        </div>
+
+        <div class="conteneur grille grille--4-col">
+          <div class="atout">
+            <ion-icon class="icone-atout" name="infinite-outline"></ion-icon>
+            <p class="titre-atout">Ne cuisinez plus jamais !</p>
+            <p class="texte-atout">
+              Nos abonnements couvrent 365 jours par an, y compris les grands
+              jours fériés.
+            </p>
+          </div>
+          <div class="atout">
+            <ion-icon class="icone-atout" name="nutrition-outline"></ion-icon>
+            <p class="titre-atout">Local et bio</p>
+            <p class="texte-atout">
+              Nos cuisiniers n'utilisent que des produits locaux, frais et bio
+              pour préparer vos repas.
+            </p>
+          </div>
+          <div class="atout">
+            <ion-icon class="icone-atout" name="leaf-outline"></ion-icon>
+            <p class="titre-atout">Zéro déchet</p>
+            <p class="texte-atout">
+              Tous nos partenaires utilisent uniquement des contenants
+              réutilisables pour emballer vos repas.
+            </p>
+          </div>
+          <div class="atout">
+            <ion-icon class="icone-atout" name="pause-outline"></ion-icon>
+            <p class="titre-atout">Pause à tout moment</p>
+            <p class="texte-atout">
+              Vous partez en vacances ? Mettez simplement votre abonnement en
+              pause, et nous vous remboursons les jours non utilisés.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-action">
+        <div class="conteneur">
+          <div class="action">
+            <div class="boite-texte-action">
+              <h2 class="titre-secondaire">Votre premier repas offert !</h2>
+              <p class="texte-action">
+                Des repas sains, savoureux et sans tracas vous attendent.
+                Commencez à bien manger dès aujourd'hui. Vous pouvez annuler ou
+                mettre en pause à tout moment. Et le premier repas est offert !
+              </p>
+
+              <form class="formulaire-action" action="#">
+                <div>
+                  <label for="nom-complet">Nom complet</label>
+                  <input
+                    id="nom-complet"
+                    type="text"
+                    placeholder="Jean Dupont"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label for="courriel">Adresse e-mail</label>
+                  <input
+                    id="courriel"
+                    type="email"
+                    placeholder="moi@exemple.com"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label for="selection-source"
+                    >Comment avez-vous entendu parler de nous ?</label
+                  >
+                  <select id="selection-source" required>
+                    <option value="">Veuillez choisir une option :</option>
+                    <option value="amis">Amis et famille</option>
+                    <option value="youtube">Vidéo YouTube</option>
+                    <option value="podcast">Podcast</option>
+                    <option value="pub">Publicité Facebook</option>
+                    <option value="autres">Autres</option>
+                  </select>
+                </div>
+
+                <button class="bouton bouton--formulaire">
+                  Inscrivez-vous maintenant
+                </button>
+
+                <!-- <input type="checkbox" />
+                <input type="number" /> -->
+              </form>
+            </div>
+            <div
+              class="boite-img-action"
+              role="img"
+              aria-label="Femme savourant un repas"
+            ></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pied-page">
+      <div class="conteneur grille grille--pied">
+        <div class="col-logo">
+          <a href="#" class="logo-pied">
+            <img class="logo" alt="Logo Omnifood" src="img/omnifood-logo.png" />
+          </a>
+
+          <ul class="liens-sociaux">
+            <li>
+              <a class="lien-pied" href="#"
+                ><ion-icon class="icone-sociale" name="logo-instagram"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a class="lien-pied" href="#"
+                ><ion-icon class="icone-sociale" name="logo-facebook"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a class="lien-pied" href="#"
+                ><ion-icon class="icone-sociale" name="logo-twitter"></ion-icon
+              ></a>
+            </li>
+          </ul>
+
+          <p class="droits-auteur">
+            Copyright &copy; 2027 par Omnifood, Inc. Tous droits réservés.
+          </p>
+        </div>
+
+        <div class="col-adresse">
+          <p class="titre-pied">Nous contacter</p>
+          <address class="contacts">
+            <p class="adresse">
+              623 Harrison St., 2e étage, San Francisco, CA 94107
+            </p>
+            <p>
+              <a class="lien-pied" href="tel:415-201-6370">415-201-6370</a
+              ><br />
+              <a class="lien-pied" href="mailto:hello@omnifood.com"
+                >hello@omnifood.com</a
+              >
+            </p>
+          </address>
+        </div>
+
+        <nav class="col-nav">
+          <p class="titre-pied">Compte</p>
+          <ul class="nav-pied">
+            <li><a class="lien-pied" href="#">Créer un compte</a></li>
+            <li><a class="lien-pied" href="#">Se connecter</a></li>
+            <li><a class="lien-pied" href="#">Application iOS</a></li>
+            <li><a class="lien-pied" href="#">Application Android</a></li>
+          </ul>
+        </nav>
+
+        <nav class="col-nav">
+          <p class="titre-pied">Entreprise</p>
+          <ul class="nav-pied">
+            <li><a class="lien-pied" href="#">À propos d'Omnifood</a></li>
+            <li><a class="lien-pied" href="#">Pour les entreprises</a></li>
+            <li><a class="lien-pied" href="#">Cuisiniers partenaires</a></li>
+            <li><a class="lien-pied" href="#">Carrières</a></li>
+          </ul>
+        </nav>
+
+        <nav class="col-nav">
+          <p class="titre-pied">Ressources</p>
+          <ul class="nav-pied">
+            <li><a class="lien-pied" href="#">Répertoire de recettes </a></li>
+            <li><a class="lien-pied" href="#">Centre d'aide</a></li>
+            <li><a class="lien-pied" href="#">Confidentialité et conditions</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Section Hero Omnifood</title>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        font-family: "Rubik", sans-serif;
+        color: #444;
+      }
+
+      .conteneur {
+        margin: 0 auto;
+        width: 1200px;
+      }
+
+      header {
+        /* background-color: orangered; */
+        height: 100vh;
+        position: relative;
+
+        background-image: linear-gradient(
+            rgba(34, 34, 34, 0.6),
+            rgba(34, 34, 34, 0.6)
+          ),
+          url(hero.jpg);
+        background-size: cover;
+        color: #fff;
+      }
+
+      nav {
+        font-size: 20px;
+        font-weight: 700;
+        display: flex;
+        justify-content: space-between;
+        padding-top: 32px;
+        /* background-image: linear-gradient(to right, red, blue); */
+
+        /* background-color: green; */
+      }
+
+      .conteneur-entete {
+        width: 1200px;
+        position: absolute;
+
+        /* Par rapport à la taille du PARENT */
+        left: 50%;
+        top: 50%;
+
+        /* Par rapport à la taille de l'ÉLÉMENT */
+        transform: translate(-50%, -50%);
+
+        /* background-color: violet; */
+
+        /* text-align: center; */
+      }
+
+      .conteneur-entete-interieur {
+        width: 50%;
+        /* background-color: blue; */
+      }
+
+      h1 {
+        font-size: 52px;
+        margin-bottom: 32px;
+        line-height: 1.05;
+      }
+
+      p {
+        font-size: 20px;
+        line-height: 1.6;
+        margin-bottom: 48px;
+      }
+
+      .bouton:link,
+      .bouton:visited {
+        font-size: 20px;
+        font-weight: 600;
+        background-color: #e67e22;
+        color: #fff;
+        text-decoration: none;
+        display: inline-block;
+        padding: 16px 32px;
+        border-radius: 9px;
+      }
+
+      h2 {
+        font-size: 44px;
+        margin-bottom: 48px;
+      }
+
+      section {
+        padding: 96px 0;
+        background-color: #f7f7f7;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="conteneur">
+        <div>LOGO</div>
+        <div>NAVIGATION</div>
+      </nav>
+
+      <div class="conteneur-entete">
+        <div class="conteneur-entete-interieur">
+          <h1>Un repas sain livré à votre porte, chaque jour</h1>
+          <p>
+            L'abonnement alimentaire intelligent, 365 jours par an, qui vous
+            fera manger sainement à nouveau. Adapté à vos goûts personnels et à
+            vos besoins nutritionnels.
+          </p>
+          <a href="#" class="bouton">Commencez à bien manger</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <div class="conteneur">
+        <h2>Un titre quelconque</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque quas,
+          minus beatae sapiente debitis voluptatum, laudantium veritatis impedit
+          corrupti officia recusandae fugit, voluptates iure velit! Ad suscipit
+          vitae nobis optio. Lorem ipsum dolor sit, amet consectetur adipisicing
+          elit. Reiciendis sequi quam earum voluptas eum laboriosam at
+          cupiditate debitis in odio adipisci repudiandae enim ea, sint quos
+          similique! Debitis, facilis dolore?
+        </p>
+      </div>
+    </section>
+  </body>
+</html>
